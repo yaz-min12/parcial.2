@@ -1,0 +1,59 @@
+body{
+	background: url("../img/estrellas");
+	font-family: verdana;
+}
+
+div{
+	background: lightpink;
+	width: 70%;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 20px;
+	border: 1px solid;
+}
+
+/*Centar titulo y justificar parrafos en caja principal*/
+
+.cajainicial h2{
+	text-align: center;
+}
+
+.cajapricipal p{
+	text-align: justify;
+}
+
+/*centrar todo el texto de cajafinal*/
+
+.cajafinal{
+	text-align: center;
+}
+
+
+div:hover{
+	background: black;
+	color: white;
+	border: 1px solid white;
+}
+
+.contenedor-boton{
+	text-align: center;
+	margin: 30px 0;
+
+}
+
+.boton-regreso a{
+display: inline-block;
+background: lightcoral;
+color: white;
+padding: 12px 25px;
+text-decoration: none;
+border-radius: 8px;
+transition: 0.3s;
+}
+
+
+.boton-regreso a:hover{
+	background: #780000;
+	transform: translateY(-5px);
+	width: center;
+}
